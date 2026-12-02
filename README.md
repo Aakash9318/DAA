@@ -2,7 +2,6 @@
 
 **University:** K.R. Mangalam University, Gurugram, Haryana  
 **Course:** Design & Analysis of Algorithms (`ETCCDA302`)  
-**Faculty:** Dr. Shweta Agarwal  
 **Student Name:** Aakash  
 **Roll No:** `2501410038`  
 **Branch & Semester:** B.Tech CSE (Cybersecurity) — 3rd Semester  
