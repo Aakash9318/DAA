@@ -1,0 +1,291 @@
+{
+  "sorting": [
+    {
+      "n": 50,
+      "bubble_ms": 0.0538,
+      "heap_ms": 0.0373,
+      "quick_ms": 0.0323,
+      "merge_ms": 0.0639,
+      "timsort_ms": 0.0073
+    },
+    {
+      "n": 100,
+      "bubble_ms": 0.4683,
+      "heap_ms": 0.1442,
+      "quick_ms": 0.0634,
+      "merge_ms": 0.0521,
+      "timsort_ms": 0.0115
+    },
+    {
+      "n": 250,
+      "bubble_ms": 1.096,
+      "heap_ms": 0.2497,
+      "quick_ms": 0.1409,
+      "merge_ms": 0.1427,
+      "timsort_ms": 0.0298
+    },
+    {
+      "n": 500,
+      "bubble_ms": 5.3681,
+      "heap_ms": 0.7618,
+      "quick_ms": 0.3017,
+      "merge_ms": 0.3145,
+      "timsort_ms": 0.0643
+    },
+    {
+      "n": 1000,
+      "bubble_ms": 23.0913,
+      "heap_ms": 1.3495,
+      "quick_ms": 0.6522,
+      "merge_ms": 0.6815,
+      "timsort_ms": 0.1514
+    },
+    {
+      "n": 2000,
+      "bubble_ms": 94.8891,
+      "heap_ms": 3.0052,
+      "quick_ms": 1.4447,
+      "merge_ms": 1.6493,
+      "timsort_ms": 0.4909
+    },
+    {
+      "n": 3000,
+      "bubble_ms": 221.8922,
+      "heap_ms": 4.8956,
+      "quick_ms": 2.3804,
+      "merge_ms": 3.0836,
+      "timsort_ms": 0.5682
+    }
+  ],
+  "knapsack": {
+    "vary_n": [
+      {
+        "n": 25,
+        "capacity": 190,
+        "bottom_up_ms": 0.1329,
+        "top_down_ms": 0.3486,
+        "rolling_1d_ms": 0.1071
+      },
+      {
+        "n": 50,
+        "capacity": 190,
+        "bottom_up_ms": 0.2547,
+        "top_down_ms": 1.3311,
+        "rolling_1d_ms": 0.2067
+      },
+      {
+        "n": 100,
+        "capacity": 190,
+        "bottom_up_ms": 0.5188,
+        "top_down_ms": 3.773,
+        "rolling_1d_ms": 0.4698
+      },
+      {
+        "n": 200,
+        "capacity": 190,
+        "bottom_up_ms": 1.0509,
+        "top_down_ms": 12.9949,
+        "rolling_1d_ms": 0.8043
+      },
+      {
+        "n": 350,
+        "capacity": 190,
+        "bottom_up_ms": 1.8083,
+        "top_down_ms": 16.6791,
+        "rolling_1d_ms": 1.4494
+      }
+    ],
+    "vary_w": [
+      {
+        "n": 100,
+        "capacity": 50,
+        "bottom_up_ms": 0.1443,
+        "top_down_ms": 1.1385,
+        "rolling_1d_ms": 0.1088
+      },
+      {
+        "n": 100,
+        "capacity": 120,
+        "bottom_up_ms": 0.3353,
+        "top_down_ms": 3.1106,
+        "rolling_1d_ms": 0.2749
+      },
+      {
+        "n": 100,
+        "capacity": 250,
+        "bottom_up_ms": 0.7047,
+        "top_down_ms": 4.8428,
+        "rolling_1d_ms": 0.5581
+      },
+      {
+        "n": 100,
+        "capacity": 500,
+        "bottom_up_ms": 1.6126,
+        "top_down_ms": 8.6752,
+        "rolling_1d_ms": 1.3026
+      },
+      {
+        "n": 100,
+        "capacity": 850,
+        "bottom_up_ms": 2.8655,
+        "top_down_ms": 10.5937,
+        "rolling_1d_ms": 2.518
+      }
+    ]
+  },
+  "routing": {
+    "graph_scaling": [
+      {
+        "vertices": 12,
+        "edges": 11,
+        "stops": 10,
+        "dijkstra_ms": 0.0633,
+        "nn_tsp_ms": 0.009,
+        "two_opt_ms": 0.0088
+      },
+      {
+        "vertices": 28,
+        "edges": 68,
+        "stops": 15,
+        "dijkstra_ms": 0.2141,
+        "nn_tsp_ms": 0.0095,
+        "two_opt_ms": 0.0166
+      },
+      {
+        "vertices": 60,
+        "edges": 318,
+        "stops": 15,
+        "dijkstra_ms": 0.6063,
+        "nn_tsp_ms": 0.0105,
+        "two_opt_ms": 0.0206
+      },
+      {
+        "vertices": 120,
+        "edges": 1285,
+        "stops": 15,
+        "dijkstra_ms": 2.0878,
+        "nn_tsp_ms": 0.0095,
+        "two_opt_ms": 0.0172
+      },
+      {
+        "vertices": 240,
+        "edges": 5162,
+        "stops": 15,
+        "dijkstra_ms": 5.6111,
+        "nn_tsp_ms": 0.0106,
+        "two_opt_ms": 0.018
+      },
+      {
+        "vertices": 360,
+        "edges": 11631,
+        "stops": 15,
+        "dijkstra_ms": 13.5336,
+        "nn_tsp_ms": 0.0113,
+        "two_opt_ms": 0.0089
+      }
+    ],
+    "tsp_quality": [
+      {
+        "stops": 4,
+        "nn_km": 43.15,
+        "two_opt_km": 43.15,
+        "exact_km": 43.15,
+        "nn_ratio": 1.0,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0048,
+        "two_opt_ms": 0.002,
+        "exact_ms": 0.0202
+      },
+      {
+        "stops": 6,
+        "nn_km": 60.11,
+        "two_opt_km": 58.33,
+        "exact_km": 58.33,
+        "nn_ratio": 1.0305,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.004,
+        "two_opt_ms": 0.0068,
+        "exact_ms": 0.0833
+      },
+      {
+        "stops": 8,
+        "nn_km": 67.5,
+        "two_opt_km": 67.5,
+        "exact_km": 63.18,
+        "nn_ratio": 1.0684,
+        "two_opt_ratio": 1.0684,
+        "nn_ms": 0.0045,
+        "two_opt_ms": 0.0035,
+        "exact_ms": 0.5177
+      },
+      {
+        "stops": 10,
+        "nn_km": 79.52,
+        "two_opt_km": 66.94,
+        "exact_km": 66.94,
+        "nn_ratio": 1.1879,
+        "two_opt_ratio": 1.0,
+        "nn_ms": 0.0059,
+        "two_opt_ms": 0.0148,
+        "exact_ms": 3.2945
+      },
+      {
+        "stops": 12,
+        "nn_km": 69.67,
+        "two_opt_km": 69.67,
+        "exact_km": 68.01,
+        "nn_ratio": 1.0244,
+        "two_opt_ratio": 1.0244,
+        "nn_ms": 0.0117,
+        "two_opt_ms": 0.0093,
+        "exact_ms": 20.7109
+      }
+    ]
+  },
+  "pipeline": [
+    {
+      "label": "Mini\n(7V, 8C, W=24)",
+      "name": "Faridabad Mini Express (Hand-Traceable)",
+      "vertices": 7,
+      "items": 8,
+      "capacity": 24,
+      "sorting_ms": 0.0052,
+      "knapsack_dp_ms": 0.0091,
+      "dijkstra_tsp_ms": 0.0193,
+      "total_ms": 0.0362
+    },
+    {
+      "label": "Medium\n(12V, 18C, W=48)",
+      "name": "Faridabad-Noida Industrial Corridor (Medium)",
+      "vertices": 12,
+      "items": 18,
+      "capacity": 48,
+      "sorting_ms": 0.0081,
+      "knapsack_dp_ms": 0.0309,
+      "dijkstra_tsp_ms": 0.0692,
+      "total_ms": 0.1089
+    },
+    {
+      "label": "Large\n(62V, 210C, W=155)",
+      "name": "Regional Faridabad-NCR Stress (62 Nodes, 210 Cargo Items)",
+      "vertices": 62,
+      "items": 210,
+      "capacity": 155,
+      "sorting_ms": 0.1211,
+      "knapsack_dp_ms": 0.9568,
+      "dijkstra_tsp_ms": 1.6219,
+      "total_ms": 2.7023
+    },
+    {
+      "label": "X-Large\n(155V, 520C, W=310)",
+      "name": "Synthetic_155V_520C",
+      "vertices": 155,
+      "items": 520,
+      "capacity": 310,
+      "sorting_ms": 0.3476,
+      "knapsack_dp_ms": 4.7626,
+      "dijkstra_tsp_ms": 13.5993,
+      "total_ms": 18.7159
+    }
+  ]
+}

@@ -1,0 +1,495 @@
++--------------------------------------------------------------------------------------------+
+|  NCR CARGO DISPATCH SYSTEM v2.0  |  Aakash (Roll No: 2501410038)                           |
+|  Scenario : Regional Faridabad-NCR Stress (62 Nodes, 210 Cargo Items)                      |
+|  Depot    : Main_Depot     | Capacity: 155 kg | Sort: merge  | TSP: nearest_neighbor_2opt  |
++--------------------------------------------------------------------------------------------+
+
+[STAGE 2A: Ranked Cargo Manifest] (210 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C076  | Node_005         |    1 |   9h |  11kg |   127 | Dispatch Cargo #76
+  C200  | Node_008         |    1 |  10h |  14kg |   124 | Dispatch Cargo #200
+  C124  | Node_022         |    1 |  20h |  13kg |   124 | Dispatch Cargo #124
+  C080  | Node_016         |    1 |   8h |  13kg |   123 | Dispatch Cargo #80
+  C088  | Node_060         |    1 |  15h |   6kg |   122 | Dispatch Cargo #88
+  C070  | Node_052         |    1 |  19h |   2kg |   122 | Dispatch Cargo #70
+  C117  | Node_015         |    1 |   3h |   8kg |   120 | Dispatch Cargo #117
+  C025  | Node_011         |    1 |  18h |   3kg |   115 | Dispatch Cargo #25
+  C191  | Node_044         |    1 |  12h |  12kg |   114 | Dispatch Cargo #191
+  C064  | Node_047         |    1 |  20h |  13kg |   114 | Dispatch Cargo #64
+  C099  | Node_009         |    1 |  24h |   4kg |   113 | Dispatch Cargo #99
+  C065  | Node_040         |    1 |   3h |  11kg |   112 | Dispatch Cargo #65
+  C069  | Node_013         |    1 |  21h |  11kg |   112 | Dispatch Cargo #69
+  C002  | Node_037         |    1 |   7h |   6kg |   111 | Dispatch Cargo #2
+  C135  | Node_009         |    1 |  12h |   9kg |   110 | Dispatch Cargo #135
+  C120  | Node_009         |    1 |  16h |  13kg |   110 | Dispatch Cargo #120
+  C183  | Node_034         |    1 |  24h |   7kg |   110 | Dispatch Cargo #183
+  C011  | Node_016         |    1 |  12h |  13kg |   108 | Dispatch Cargo #11
+  C199  | Node_038         |    1 |  16h |  13kg |   107 | Dispatch Cargo #199
+  C100  | Node_033         |    1 |  20h |   1kg |   107 | Dispatch Cargo #100
+  C190  | Node_043         |    1 |   1h |  11kg |   106 | Dispatch Cargo #190
+  C055  | Node_003         |    1 |   6h |  12kg |   106 | Dispatch Cargo #55
+  C185  | Node_051         |    1 |  14h |  11kg |   106 | Dispatch Cargo #185
+  C091  | Node_033         |    1 |  24h |  14kg |   105 | Dispatch Cargo #91
+  C020  | Node_040         |    1 |  19h |  14kg |   104 | Dispatch Cargo #20
+  C198  | Node_034         |    1 |   2h |   9kg |   103 | Dispatch Cargo #198
+  C140  | Node_045         |    1 |   8h |   9kg |   103 | Dispatch Cargo #140
+  C068  | Node_005         |    1 |   1h |  14kg |   101 | Dispatch Cargo #68
+  C193  | Node_022         |    1 |   8h |   8kg |   100 | Dispatch Cargo #193
+  C027  | Node_056         |    1 |   2h |   5kg |    99 | Dispatch Cargo #27
+  C084  | Node_034         |    1 |   9h |   5kg |    99 | Dispatch Cargo #84
+  C059  | Node_025         |    1 |  12h |   4kg |    98 | Dispatch Cargo #59
+  C110  | Node_019         |    1 |  20h |   8kg |    98 | Dispatch Cargo #110
+  C152  | Node_043         |    1 |   3h |   1kg |    95 | Dispatch Cargo #152
+  C018  | Node_041         |    1 |  20h |   3kg |    94 | Dispatch Cargo #18
+  C066  | Node_061         |    1 |   8h |   4kg |    93 | Dispatch Cargo #66
+  C201  | Node_045         |    1 |   6h |   5kg |    92 | Dispatch Cargo #201
+  C174  | Node_003         |    1 |   1h |   3kg |    91 | Dispatch Cargo #174
+  C111  | Node_015         |    1 |   3h |   6kg |    88 | Dispatch Cargo #111
+  C096  | Node_046         |    1 |  23h |   4kg |    88 | Dispatch Cargo #96
+  C189  | Node_033         |    1 |   8h |  11kg |    87 | Dispatch Cargo #189
+  C093  | Node_019         |    1 |   9h |  14kg |    87 | Dispatch Cargo #93
+  C078  | Node_018         |    1 |   3h |  13kg |    86 | Dispatch Cargo #78
+  C194  | Node_013         |    1 |  19h |   9kg |    86 | Dispatch Cargo #194
+  C037  | Node_047         |    1 |  10h |   7kg |    85 | Dispatch Cargo #37
+  C017  | Node_021         |    2 |  16h |   2kg |   114 | Dispatch Cargo #17
+  C013  | Node_030         |    2 |   1h |  13kg |   112 | Dispatch Cargo #13
+  C046  | Node_003         |    2 |   8h |   7kg |   112 | Dispatch Cargo #46
+  C101  | Node_059         |    2 |   9h |   9kg |   112 | Dispatch Cargo #101
+  C202  | Node_028         |    2 |  16h |   6kg |   112 | Dispatch Cargo #202
+  C153  | Node_056         |    2 |  23h |  10kg |   112 | Dispatch Cargo #153
+  C097  | Node_014         |    2 |   3h |  14kg |   111 | Dispatch Cargo #97
+  C103  | Node_056         |    2 |   1h |   4kg |   110 | Dispatch Cargo #103
+  C052  | Node_004         |    2 |   6h |  11kg |   109 | Dispatch Cargo #52
+  C047  | Node_024         |    2 |   8h |   8kg |   108 | Dispatch Cargo #47
+  C090  | Node_001         |    2 |   5h |  14kg |   107 | Dispatch Cargo #90
+  C159  | Node_022         |    2 |  18h |  10kg |   107 | Dispatch Cargo #159
+  C175  | Node_048         |    2 |   1h |   3kg |   106 | Dispatch Cargo #175
+  C157  | Node_043         |    2 |  20h |  14kg |   106 | Dispatch Cargo #157
+  C195  | Node_057         |    2 |  13h |   8kg |   104 | Dispatch Cargo #195
+  C071  | Node_036         |    2 |  22h |   3kg |   101 | Dispatch Cargo #71
+  C171  | Node_022         |    2 |  12h |   2kg |   100 | Dispatch Cargo #171
+  C038  | Node_050         |    2 |  21h |   5kg |   100 | Dispatch Cargo #38
+  C014  | Node_006         |    2 |   3h |  11kg |    99 | Dispatch Cargo #14
+  C050  | Node_053         |    2 |   3h |   7kg |    98 | Dispatch Cargo #50
+  C003  | Node_033         |    2 |  11h |   4kg |    98 | Dispatch Cargo #3
+  C049  | Node_002         |    2 |   1h |   8kg |    97 | Dispatch Cargo #49
+  C139  | Node_005         |    2 |   7h |   8kg |    95 | Dispatch Cargo #139
+  C173  | Node_019         |    2 |  18h |  13kg |    95 | Dispatch Cargo #173
+  C106  | Node_061         |    2 |  21h |  12kg |    95 | Dispatch Cargo #106
+  C072  | Node_001         |    2 |   4h |   2kg |    94 | Dispatch Cargo #72
+  C045  | Node_060         |    2 |  11h |   6kg |    94 | Dispatch Cargo #45
+  C042  | Node_050         |    2 |   5h |   3kg |    93 | Dispatch Cargo #42
+  C196  | Node_015         |    2 |  11h |   2kg |    93 | Dispatch Cargo #196
+  C061  | Node_030         |    2 |   1h |   4kg |    92 | Dispatch Cargo #61
+  C114  | Node_005         |    2 |  20h |  12kg |    91 | Dispatch Cargo #114
+  C067  | Node_001         |    2 |   4h |  10kg |    89 | Dispatch Cargo #67
+  C125  | Node_002         |    2 |   6h |  12kg |    89 | Dispatch Cargo #125
+  C168  | Node_036         |    2 |  16h |   8kg |    88 | Dispatch Cargo #168
+  C127  | Node_026         |    2 |  14h |   6kg |    86 | Dispatch Cargo #127
+  C053  | Node_035         |    2 |  17h |   6kg |    85 | Dispatch Cargo #53
+  C206  | Node_020         |    2 |   8h |  11kg |    84 | Dispatch Cargo #206
+  C083  | Node_003         |    2 |  18h |  13kg |    81 | Dispatch Cargo #83
+  C008  | Node_050         |    2 |  21h |   8kg |    81 | Dispatch Cargo #8
+  C062  | Node_061         |    2 |   3h |   4kg |    79 | Dispatch Cargo #62
+  C033  | Node_047         |    2 |   6h |  11kg |    79 | Dispatch Cargo #33
+  C131  | Node_020         |    2 |  14h |   8kg |    78 | Dispatch Cargo #131
+  C063  | Node_033         |    2 |  16h |   2kg |    78 | Dispatch Cargo #63
+  C001  | Node_001         |    2 |  16h |   9kg |    78 | Dispatch Cargo #1
+  C181  | Node_051         |    2 |   4h |  13kg |    76 | Dispatch Cargo #181
+  C085  | Node_021         |    2 |   6h |   5kg |    76 | Dispatch Cargo #85
+  C057  | Node_040         |    2 |  21h |  10kg |    76 | Dispatch Cargo #57
+  C089  | Node_045         |    2 |  21h |   1kg |    75 | Dispatch Cargo #89
+  C133  | Node_050         |    2 |   5h |   7kg |    73 | Dispatch Cargo #133
+  C184  | Node_003         |    2 |  24h |   9kg |    72 | Dispatch Cargo #184
+  C073  | Node_040         |    2 |  11h |  11kg |    71 | Dispatch Cargo #73
+  C177  | Node_002         |    2 |  15h |   5kg |    71 | Dispatch Cargo #177
+  C130  | Node_017         |    2 |  22h |   8kg |    71 | Dispatch Cargo #130
+  C197  | Node_053         |    2 |   5h |  14kg |    70 | Dispatch Cargo #197
+  C034  | Node_061         |    3 |   8h |  14kg |   101 | Dispatch Cargo #34
+  C116  | Node_043         |    3 |  21h |  13kg |   101 | Dispatch Cargo #116
+  C012  | Node_025         |    3 |  23h |  10kg |   101 | Dispatch Cargo #12
+  C155  | Node_042         |    3 |  12h |  11kg |   100 | Dispatch Cargo #155
+  C165  | Node_031         |    3 |  21h |   7kg |   100 | Dispatch Cargo #165
+  C030  | Node_042         |    3 |  16h |  13kg |    99 | Dispatch Cargo #30
+  C126  | Node_053         |    3 |   9h |  11kg |    95 | Dispatch Cargo #126
+  C138  | Node_045         |    3 |  24h |  11kg |    94 | Dispatch Cargo #138
+  C035  | Node_025         |    3 |   6h |   8kg |    89 | Dispatch Cargo #35
+  C113  | Node_048         |    3 |   6h |   1kg |    88 | Dispatch Cargo #113
+  C105  | Node_045         |    3 |  23h |   8kg |    85 | Dispatch Cargo #105
+  C187  | Node_006         |    3 |   5h |   3kg |    81 | Dispatch Cargo #187
+  C205  | Node_034         |    3 |  16h |   2kg |    79 | Dispatch Cargo #205
+  C041  | Node_053         |    3 |  17h |  12kg |    79 | Dispatch Cargo #41
+  C162  | Node_017         |    3 |  19h |   5kg |    79 | Dispatch Cargo #162
+  C094  | Node_043         |    3 |   9h |   1kg |    76 | Dispatch Cargo #94
+  C172  | Node_038         |    3 |  16h |  12kg |    73 | Dispatch Cargo #172
+  C209  | Node_010         |    3 |   5h |   8kg |    72 | Dispatch Cargo #209
+  C022  | Node_061         |    3 |  14h |  11kg |    71 | Dispatch Cargo #22
+  C208  | Node_024         |    3 |  16h |   3kg |    69 | Dispatch Cargo #208
+  C040  | Node_023         |    3 |   8h |  12kg |    68 | Dispatch Cargo #40
+  C163  | Node_006         |    3 |  12h |   8kg |    68 | Dispatch Cargo #163
+  C108  | Node_036         |    3 |  21h |   8kg |    67 | Dispatch Cargo #108
+  C167  | Node_004         |    3 |   3h |  12kg |    66 | Dispatch Cargo #167
+  C024  | Node_041         |    3 |  19h |  11kg |    66 | Dispatch Cargo #24
+  C128  | Node_018         |    3 |  24h |   5kg |    65 | Dispatch Cargo #128
+  C146  | Node_044         |    3 |   8h |  11kg |    64 | Dispatch Cargo #146
+  C007  | Node_017         |    3 |  12h |   5kg |    64 | Dispatch Cargo #7
+  C056  | Node_013         |    3 |   2h |   7kg |    63 | Dispatch Cargo #56
+  C123  | Node_003         |    3 |  24h |   8kg |    59 | Dispatch Cargo #123
+  C166  | Node_028         |    3 |  12h |   8kg |    58 | Dispatch Cargo #166
+  C154  | Node_059         |    3 |  15h |   9kg |    58 | Dispatch Cargo #154
+  C058  | Node_041         |    3 |   5h |   4kg |    57 | Dispatch Cargo #58
+  C031  | Node_018         |    3 |  17h |  13kg |    57 | Dispatch Cargo #31
+  C160  | Node_059         |    4 |   9h |  13kg |    88 | Dispatch Cargo #160
+  C098  | Node_019         |    4 |  15h |   3kg |    88 | Dispatch Cargo #98
+  C141  | Node_012         |    4 |  19h |   2kg |    88 | Dispatch Cargo #141
+  C026  | Node_048         |    4 |  21h |   9kg |    88 | Dispatch Cargo #26
+  C092  | Node_042         |    4 |  14h |   7kg |    86 | Dispatch Cargo #92
+  C164  | Node_004         |    4 |   4h |   9kg |    84 | Dispatch Cargo #164
+  C048  | Node_042         |    4 |  13h |   6kg |    84 | Dispatch Cargo #48
+  C104  | Node_061         |    4 |  13h |   6kg |    84 | Dispatch Cargo #104
+  C180  | Node_054         |    4 |  22h |  10kg |    84 | Dispatch Cargo #180
+  C051  | Node_040         |    4 |  16h |   3kg |    81 | Dispatch Cargo #51
+  C077  | Node_008         |    4 |  22h |   7kg |    80 | Dispatch Cargo #77
+  C006  | Node_057         |    4 |  16h |   8kg |    79 | Dispatch Cargo #6
+  C102  | Node_012         |    4 |  21h |  12kg |    79 | Dispatch Cargo #102
+  C010  | Node_008         |    4 |  23h |   8kg |    78 | Dispatch Cargo #10
+  C009  | Node_019         |    4 |   6h |   3kg |    75 | Dispatch Cargo #9
+  C075  | Node_057         |    4 |  10h |   1kg |    75 | Dispatch Cargo #75
+  C021  | Node_024         |    4 |   8h |  12kg |    71 | Dispatch Cargo #21
+  C036  | Node_009         |    4 |  15h |   4kg |    71 | Dispatch Cargo #36
+  C044  | Node_010         |    4 |  13h |  10kg |    69 | Dispatch Cargo #44
+  C156  | Node_033         |    4 |  22h |   5kg |    67 | Dispatch Cargo #156
+  C039  | Node_023         |    4 |   6h |   2kg |    66 | Dispatch Cargo #39
+  C119  | Node_009         |    4 |   7h |   7kg |    66 | Dispatch Cargo #119
+  C151  | Node_027         |    4 |  13h |  14kg |    66 | Dispatch Cargo #151
+  C136  | Node_021         |    4 |  23h |   1kg |    65 | Dispatch Cargo #136
+  C203  | Node_040         |    4 |  14h |  13kg |    63 | Dispatch Cargo #203
+  C143  | Node_056         |    4 |   7h |   6kg |    62 | Dispatch Cargo #143
+  C144  | Node_043         |    4 |  23h |   7kg |    62 | Dispatch Cargo #144
+  C182  | Node_034         |    4 |  15h |  12kg |    61 | Dispatch Cargo #182
+  C043  | Node_010         |    4 |   5h |   2kg |    59 | Dispatch Cargo #43
+  C188  | Node_005         |    4 |   3h |  10kg |    58 | Dispatch Cargo #188
+  C109  | Node_008         |    4 |  14h |  10kg |    58 | Dispatch Cargo #109
+  C129  | Node_011         |    4 |   4h |  10kg |    56 | Dispatch Cargo #129
+  C023  | Node_003         |    4 |  10h |   7kg |    56 | Dispatch Cargo #23
+  C004  | Node_056         |    4 |  10h |   8kg |    56 | Dispatch Cargo #4
+  C028  | Node_034         |    4 |  24h |   8kg |    51 | Dispatch Cargo #28
+  C060  | Node_018         |    4 |  19h |  11kg |    48 | Dispatch Cargo #60
+  C015  | Node_005         |    4 |   3h |  13kg |    47 | Dispatch Cargo #15
+  C112  | Node_032         |    4 |  15h |   3kg |    47 | Dispatch Cargo #112
+  C016  | Node_044         |    5 |  13h |  12kg |    74 | Dispatch Cargo #16
+  C150  | Node_010         |    5 |   4h |   2kg |    73 | Dispatch Cargo #150
+  C121  | Node_022         |    5 |   2h |  14kg |    72 | Dispatch Cargo #121
+  C019  | Node_004         |    5 |  13h |   7kg |    71 | Dispatch Cargo #19
+  C087  | Node_036         |    5 |  12h |   7kg |    68 | Dispatch Cargo #87
+  C134  | Node_055         |    5 |   6h |   4kg |    67 | Dispatch Cargo #134
+  C161  | Node_008         |    5 |  13h |  11kg |    67 | Dispatch Cargo #161
+  C179  | Node_002         |    5 |  12h |  13kg |    66 | Dispatch Cargo #179
+  C137  | Node_055         |    5 |  12h |  14kg |    66 | Dispatch Cargo #137
+  C086  | Node_046         |    5 |   7h |  13kg |    64 | Dispatch Cargo #86
+  C082  | Node_059         |    5 |   4h |  14kg |    63 | Dispatch Cargo #82
+  C210  | Node_011         |    5 |   7h |  14kg |    63 | Dispatch Cargo #210
+  C192  | Node_008         |    5 |  17h |   7kg |    62 | Dispatch Cargo #192
+  C158  | Node_010         |    5 |   3h |   4kg |    61 | Dispatch Cargo #158
+  C054  | Node_009         |    5 |  18h |   4kg |    61 | Dispatch Cargo #54
+  C176  | Node_035         |    5 |   7h |   3kg |    60 | Dispatch Cargo #176
+  C204  | Node_040         |    5 |  20h |  13kg |    60 | Dispatch Cargo #204
+  C132  | Node_038         |    5 |  21h |  11kg |    55 | Dispatch Cargo #132
+  C081  | Node_049         |    5 |   7h |   1kg |    53 | Dispatch Cargo #81
+  C005  | Node_007         |    5 |  13h |   4kg |    50 | Dispatch Cargo #5
+  C149  | Node_046         |    5 |  18h |   3kg |    50 | Dispatch Cargo #149
+  C207  | Node_048         |    5 |   6h |   3kg |    48 | Dispatch Cargo #207
+  C170  | Node_052         |    5 |  20h |  12kg |    47 | Dispatch Cargo #170
+  C147  | Node_005         |    5 |   3h |   5kg |    45 | Dispatch Cargo #147
+  C122  | Node_039         |    5 |  11h |   8kg |    44 | Dispatch Cargo #122
+  C186  | Node_014         |    5 |   7h |   2kg |    42 | Dispatch Cargo #186
+  C115  | Node_059         |    5 |   3h |   5kg |    41 | Dispatch Cargo #115
+  C142  | Node_042         |    5 |  19h |   3kg |    41 | Dispatch Cargo #142
+  C029  | Node_033         |    5 |   9h |  11kg |    40 | Dispatch Cargo #29
+  C079  | Node_035         |    5 |   1h |   7kg |    38 | Dispatch Cargo #79
+  C148  | Node_028         |    5 |  24h |   4kg |    35 | Dispatch Cargo #148
+  C107  | Node_023         |    5 |   2h |   5kg |    34 | Dispatch Cargo #107
+  C032  | Node_003         |    5 |   2h |  12kg |    34 | Dispatch Cargo #32
+  C095  | Node_035         |    5 |  13h |   8kg |    34 | Dispatch Cargo #95
+  C074  | Node_046         |    5 |  15h |  10kg |    34 | Dispatch Cargo #74
+  C178  | Node_051         |    5 |  12h |   9kg |    33 | Dispatch Cargo #178
+  C118  | Node_035         |    5 |  20h |   6kg |    33 | Dispatch Cargo #118
+  C169  | Node_005         |    5 |  22h |   7kg |    32 | Dispatch Cargo #169
+  C145  | Node_048         |    5 |  23h |   5kg |    32 | Dispatch Cargo #145
+
+[STAGE 2B: Optimal Loaded Cargo (0/1 Knapsack DP)] (52 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C088  | Node_060         |    1 |  15h |   6kg |   122 | Dispatch Cargo #88
+  C070  | Node_052         |    1 |  19h |   2kg |   122 | Dispatch Cargo #70
+  C025  | Node_011         |    1 |  18h |   3kg |   115 | Dispatch Cargo #25
+  C099  | Node_009         |    1 |  24h |   4kg |   113 | Dispatch Cargo #99
+  C002  | Node_037         |    1 |   7h |   6kg |   111 | Dispatch Cargo #2
+  C100  | Node_033         |    1 |  20h |   1kg |   107 | Dispatch Cargo #100
+  C027  | Node_056         |    1 |   2h |   5kg |    99 | Dispatch Cargo #27
+  C084  | Node_034         |    1 |   9h |   5kg |    99 | Dispatch Cargo #84
+  C059  | Node_025         |    1 |  12h |   4kg |    98 | Dispatch Cargo #59
+  C152  | Node_043         |    1 |   3h |   1kg |    95 | Dispatch Cargo #152
+  C018  | Node_041         |    1 |  20h |   3kg |    94 | Dispatch Cargo #18
+  C066  | Node_061         |    1 |   8h |   4kg |    93 | Dispatch Cargo #66
+  C201  | Node_045         |    1 |   6h |   5kg |    92 | Dispatch Cargo #201
+  C174  | Node_003         |    1 |   1h |   3kg |    91 | Dispatch Cargo #174
+  C096  | Node_046         |    1 |  23h |   4kg |    88 | Dispatch Cargo #96
+  C017  | Node_021         |    2 |  16h |   2kg |   114 | Dispatch Cargo #17
+  C202  | Node_028         |    2 |  16h |   6kg |   112 | Dispatch Cargo #202
+  C103  | Node_056         |    2 |   1h |   4kg |   110 | Dispatch Cargo #103
+  C175  | Node_048         |    2 |   1h |   3kg |   106 | Dispatch Cargo #175
+  C071  | Node_036         |    2 |  22h |   3kg |   101 | Dispatch Cargo #71
+  C171  | Node_022         |    2 |  12h |   2kg |   100 | Dispatch Cargo #171
+  C038  | Node_050         |    2 |  21h |   5kg |   100 | Dispatch Cargo #38
+  C003  | Node_033         |    2 |  11h |   4kg |    98 | Dispatch Cargo #3
+  C072  | Node_001         |    2 |   4h |   2kg |    94 | Dispatch Cargo #72
+  C042  | Node_050         |    2 |   5h |   3kg |    93 | Dispatch Cargo #42
+  C196  | Node_015         |    2 |  11h |   2kg |    93 | Dispatch Cargo #196
+  C061  | Node_030         |    2 |   1h |   4kg |    92 | Dispatch Cargo #61
+  C062  | Node_061         |    2 |   3h |   4kg |    79 | Dispatch Cargo #62
+  C063  | Node_033         |    2 |  16h |   2kg |    78 | Dispatch Cargo #63
+  C089  | Node_045         |    2 |  21h |   1kg |    75 | Dispatch Cargo #89
+  C113  | Node_048         |    3 |   6h |   1kg |    88 | Dispatch Cargo #113
+  C187  | Node_006         |    3 |   5h |   3kg |    81 | Dispatch Cargo #187
+  C205  | Node_034         |    3 |  16h |   2kg |    79 | Dispatch Cargo #205
+  C094  | Node_043         |    3 |   9h |   1kg |    76 | Dispatch Cargo #94
+  C208  | Node_024         |    3 |  16h |   3kg |    69 | Dispatch Cargo #208
+  C098  | Node_019         |    4 |  15h |   3kg |    88 | Dispatch Cargo #98
+  C141  | Node_012         |    4 |  19h |   2kg |    88 | Dispatch Cargo #141
+  C051  | Node_040         |    4 |  16h |   3kg |    81 | Dispatch Cargo #51
+  C009  | Node_019         |    4 |   6h |   3kg |    75 | Dispatch Cargo #9
+  C075  | Node_057         |    4 |  10h |   1kg |    75 | Dispatch Cargo #75
+  C036  | Node_009         |    4 |  15h |   4kg |    71 | Dispatch Cargo #36
+  C039  | Node_023         |    4 |   6h |   2kg |    66 | Dispatch Cargo #39
+  C136  | Node_021         |    4 |  23h |   1kg |    65 | Dispatch Cargo #136
+  C043  | Node_010         |    4 |   5h |   2kg |    59 | Dispatch Cargo #43
+  C112  | Node_032         |    4 |  15h |   3kg |    47 | Dispatch Cargo #112
+  C150  | Node_010         |    5 |   4h |   2kg |    73 | Dispatch Cargo #150
+  C134  | Node_055         |    5 |   6h |   4kg |    67 | Dispatch Cargo #134
+  C176  | Node_035         |    5 |   7h |   3kg |    60 | Dispatch Cargo #176
+  C081  | Node_049         |    5 |   7h |   1kg |    53 | Dispatch Cargo #81
+  C149  | Node_046         |    5 |  18h |   3kg |    50 | Dispatch Cargo #149
+  C207  | Node_048         |    5 |   6h |   3kg |    48 | Dispatch Cargo #207
+  C186  | Node_014         |    5 |   7h |   2kg |    42 | Dispatch Cargo #186
+
+[Deferred Cargo (Next Trip)] (158 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C076  | Node_005         |    1 |   9h |  11kg |   127 | Dispatch Cargo #76
+  C200  | Node_008         |    1 |  10h |  14kg |   124 | Dispatch Cargo #200
+  C124  | Node_022         |    1 |  20h |  13kg |   124 | Dispatch Cargo #124
+  C080  | Node_016         |    1 |   8h |  13kg |   123 | Dispatch Cargo #80
+  C117  | Node_015         |    1 |   3h |   8kg |   120 | Dispatch Cargo #117
+  C191  | Node_044         |    1 |  12h |  12kg |   114 | Dispatch Cargo #191
+  C064  | Node_047         |    1 |  20h |  13kg |   114 | Dispatch Cargo #64
+  C065  | Node_040         |    1 |   3h |  11kg |   112 | Dispatch Cargo #65
+  C069  | Node_013         |    1 |  21h |  11kg |   112 | Dispatch Cargo #69
+  C135  | Node_009         |    1 |  12h |   9kg |   110 | Dispatch Cargo #135
+  C120  | Node_009         |    1 |  16h |  13kg |   110 | Dispatch Cargo #120
+  C183  | Node_034         |    1 |  24h |   7kg |   110 | Dispatch Cargo #183
+  C011  | Node_016         |    1 |  12h |  13kg |   108 | Dispatch Cargo #11
+  C199  | Node_038         |    1 |  16h |  13kg |   107 | Dispatch Cargo #199
+  C190  | Node_043         |    1 |   1h |  11kg |   106 | Dispatch Cargo #190
+  C055  | Node_003         |    1 |   6h |  12kg |   106 | Dispatch Cargo #55
+  C185  | Node_051         |    1 |  14h |  11kg |   106 | Dispatch Cargo #185
+  C091  | Node_033         |    1 |  24h |  14kg |   105 | Dispatch Cargo #91
+  C020  | Node_040         |    1 |  19h |  14kg |   104 | Dispatch Cargo #20
+  C198  | Node_034         |    1 |   2h |   9kg |   103 | Dispatch Cargo #198
+  C140  | Node_045         |    1 |   8h |   9kg |   103 | Dispatch Cargo #140
+  C068  | Node_005         |    1 |   1h |  14kg |   101 | Dispatch Cargo #68
+  C193  | Node_022         |    1 |   8h |   8kg |   100 | Dispatch Cargo #193
+  C110  | Node_019         |    1 |  20h |   8kg |    98 | Dispatch Cargo #110
+  C111  | Node_015         |    1 |   3h |   6kg |    88 | Dispatch Cargo #111
+  C189  | Node_033         |    1 |   8h |  11kg |    87 | Dispatch Cargo #189
+  C093  | Node_019         |    1 |   9h |  14kg |    87 | Dispatch Cargo #93
+  C078  | Node_018         |    1 |   3h |  13kg |    86 | Dispatch Cargo #78
+  C194  | Node_013         |    1 |  19h |   9kg |    86 | Dispatch Cargo #194
+  C037  | Node_047         |    1 |  10h |   7kg |    85 | Dispatch Cargo #37
+  C013  | Node_030         |    2 |   1h |  13kg |   112 | Dispatch Cargo #13
+  C046  | Node_003         |    2 |   8h |   7kg |   112 | Dispatch Cargo #46
+  C101  | Node_059         |    2 |   9h |   9kg |   112 | Dispatch Cargo #101
+  C153  | Node_056         |    2 |  23h |  10kg |   112 | Dispatch Cargo #153
+  C097  | Node_014         |    2 |   3h |  14kg |   111 | Dispatch Cargo #97
+  C052  | Node_004         |    2 |   6h |  11kg |   109 | Dispatch Cargo #52
+  C047  | Node_024         |    2 |   8h |   8kg |   108 | Dispatch Cargo #47
+  C090  | Node_001         |    2 |   5h |  14kg |   107 | Dispatch Cargo #90
+  C159  | Node_022         |    2 |  18h |  10kg |   107 | Dispatch Cargo #159
+  C157  | Node_043         |    2 |  20h |  14kg |   106 | Dispatch Cargo #157
+  C195  | Node_057         |    2 |  13h |   8kg |   104 | Dispatch Cargo #195
+  C014  | Node_006         |    2 |   3h |  11kg |    99 | Dispatch Cargo #14
+  C050  | Node_053         |    2 |   3h |   7kg |    98 | Dispatch Cargo #50
+  C049  | Node_002         |    2 |   1h |   8kg |    97 | Dispatch Cargo #49
+  C139  | Node_005         |    2 |   7h |   8kg |    95 | Dispatch Cargo #139
+  C173  | Node_019         |    2 |  18h |  13kg |    95 | Dispatch Cargo #173
+  C106  | Node_061         |    2 |  21h |  12kg |    95 | Dispatch Cargo #106
+  C045  | Node_060         |    2 |  11h |   6kg |    94 | Dispatch Cargo #45
+  C114  | Node_005         |    2 |  20h |  12kg |    91 | Dispatch Cargo #114
+  C067  | Node_001         |    2 |   4h |  10kg |    89 | Dispatch Cargo #67
+  C125  | Node_002         |    2 |   6h |  12kg |    89 | Dispatch Cargo #125
+  C168  | Node_036         |    2 |  16h |   8kg |    88 | Dispatch Cargo #168
+  C127  | Node_026         |    2 |  14h |   6kg |    86 | Dispatch Cargo #127
+  C053  | Node_035         |    2 |  17h |   6kg |    85 | Dispatch Cargo #53
+  C206  | Node_020         |    2 |   8h |  11kg |    84 | Dispatch Cargo #206
+  C083  | Node_003         |    2 |  18h |  13kg |    81 | Dispatch Cargo #83
+  C008  | Node_050         |    2 |  21h |   8kg |    81 | Dispatch Cargo #8
+  C033  | Node_047         |    2 |   6h |  11kg |    79 | Dispatch Cargo #33
+  C131  | Node_020         |    2 |  14h |   8kg |    78 | Dispatch Cargo #131
+  C001  | Node_001         |    2 |  16h |   9kg |    78 | Dispatch Cargo #1
+  C181  | Node_051         |    2 |   4h |  13kg |    76 | Dispatch Cargo #181
+  C085  | Node_021         |    2 |   6h |   5kg |    76 | Dispatch Cargo #85
+  C057  | Node_040         |    2 |  21h |  10kg |    76 | Dispatch Cargo #57
+  C133  | Node_050         |    2 |   5h |   7kg |    73 | Dispatch Cargo #133
+  C184  | Node_003         |    2 |  24h |   9kg |    72 | Dispatch Cargo #184
+  C073  | Node_040         |    2 |  11h |  11kg |    71 | Dispatch Cargo #73
+  C177  | Node_002         |    2 |  15h |   5kg |    71 | Dispatch Cargo #177
+  C130  | Node_017         |    2 |  22h |   8kg |    71 | Dispatch Cargo #130
+  C197  | Node_053         |    2 |   5h |  14kg |    70 | Dispatch Cargo #197
+  C034  | Node_061         |    3 |   8h |  14kg |   101 | Dispatch Cargo #34
+  C116  | Node_043         |    3 |  21h |  13kg |   101 | Dispatch Cargo #116
+  C012  | Node_025         |    3 |  23h |  10kg |   101 | Dispatch Cargo #12
+  C155  | Node_042         |    3 |  12h |  11kg |   100 | Dispatch Cargo #155
+  C165  | Node_031         |    3 |  21h |   7kg |   100 | Dispatch Cargo #165
+  C030  | Node_042         |    3 |  16h |  13kg |    99 | Dispatch Cargo #30
+  C126  | Node_053         |    3 |   9h |  11kg |    95 | Dispatch Cargo #126
+  C138  | Node_045         |    3 |  24h |  11kg |    94 | Dispatch Cargo #138
+  C035  | Node_025         |    3 |   6h |   8kg |    89 | Dispatch Cargo #35
+  C105  | Node_045         |    3 |  23h |   8kg |    85 | Dispatch Cargo #105
+  C041  | Node_053         |    3 |  17h |  12kg |    79 | Dispatch Cargo #41
+  C162  | Node_017         |    3 |  19h |   5kg |    79 | Dispatch Cargo #162
+  C172  | Node_038         |    3 |  16h |  12kg |    73 | Dispatch Cargo #172
+  C209  | Node_010         |    3 |   5h |   8kg |    72 | Dispatch Cargo #209
+  C022  | Node_061         |    3 |  14h |  11kg |    71 | Dispatch Cargo #22
+  C040  | Node_023         |    3 |   8h |  12kg |    68 | Dispatch Cargo #40
+  C163  | Node_006         |    3 |  12h |   8kg |    68 | Dispatch Cargo #163
+  C108  | Node_036         |    3 |  21h |   8kg |    67 | Dispatch Cargo #108
+  C167  | Node_004         |    3 |   3h |  12kg |    66 | Dispatch Cargo #167
+  C024  | Node_041         |    3 |  19h |  11kg |    66 | Dispatch Cargo #24
+  C128  | Node_018         |    3 |  24h |   5kg |    65 | Dispatch Cargo #128
+  C146  | Node_044         |    3 |   8h |  11kg |    64 | Dispatch Cargo #146
+  C007  | Node_017         |    3 |  12h |   5kg |    64 | Dispatch Cargo #7
+  C056  | Node_013         |    3 |   2h |   7kg |    63 | Dispatch Cargo #56
+  C123  | Node_003         |    3 |  24h |   8kg |    59 | Dispatch Cargo #123
+  C166  | Node_028         |    3 |  12h |   8kg |    58 | Dispatch Cargo #166
+  C154  | Node_059         |    3 |  15h |   9kg |    58 | Dispatch Cargo #154
+  C058  | Node_041         |    3 |   5h |   4kg |    57 | Dispatch Cargo #58
+  C031  | Node_018         |    3 |  17h |  13kg |    57 | Dispatch Cargo #31
+  C160  | Node_059         |    4 |   9h |  13kg |    88 | Dispatch Cargo #160
+  C026  | Node_048         |    4 |  21h |   9kg |    88 | Dispatch Cargo #26
+  C092  | Node_042         |    4 |  14h |   7kg |    86 | Dispatch Cargo #92
+  C164  | Node_004         |    4 |   4h |   9kg |    84 | Dispatch Cargo #164
+  C048  | Node_042         |    4 |  13h |   6kg |    84 | Dispatch Cargo #48
+  C104  | Node_061         |    4 |  13h |   6kg |    84 | Dispatch Cargo #104
+  C180  | Node_054         |    4 |  22h |  10kg |    84 | Dispatch Cargo #180
+  C077  | Node_008         |    4 |  22h |   7kg |    80 | Dispatch Cargo #77
+  C006  | Node_057         |    4 |  16h |   8kg |    79 | Dispatch Cargo #6
+  C102  | Node_012         |    4 |  21h |  12kg |    79 | Dispatch Cargo #102
+  C010  | Node_008         |    4 |  23h |   8kg |    78 | Dispatch Cargo #10
+  C021  | Node_024         |    4 |   8h |  12kg |    71 | Dispatch Cargo #21
+  C044  | Node_010         |    4 |  13h |  10kg |    69 | Dispatch Cargo #44
+  C156  | Node_033         |    4 |  22h |   5kg |    67 | Dispatch Cargo #156
+  C119  | Node_009         |    4 |   7h |   7kg |    66 | Dispatch Cargo #119
+  C151  | Node_027         |    4 |  13h |  14kg |    66 | Dispatch Cargo #151
+  C203  | Node_040         |    4 |  14h |  13kg |    63 | Dispatch Cargo #203
+  C143  | Node_056         |    4 |   7h |   6kg |    62 | Dispatch Cargo #143
+  C144  | Node_043         |    4 |  23h |   7kg |    62 | Dispatch Cargo #144
+  C182  | Node_034         |    4 |  15h |  12kg |    61 | Dispatch Cargo #182
+  C188  | Node_005         |    4 |   3h |  10kg |    58 | Dispatch Cargo #188
+  C109  | Node_008         |    4 |  14h |  10kg |    58 | Dispatch Cargo #109
+  C129  | Node_011         |    4 |   4h |  10kg |    56 | Dispatch Cargo #129
+  C023  | Node_003         |    4 |  10h |   7kg |    56 | Dispatch Cargo #23
+  C004  | Node_056         |    4 |  10h |   8kg |    56 | Dispatch Cargo #4
+  C028  | Node_034         |    4 |  24h |   8kg |    51 | Dispatch Cargo #28
+  C060  | Node_018         |    4 |  19h |  11kg |    48 | Dispatch Cargo #60
+  C015  | Node_005         |    4 |   3h |  13kg |    47 | Dispatch Cargo #15
+  C016  | Node_044         |    5 |  13h |  12kg |    74 | Dispatch Cargo #16
+  C121  | Node_022         |    5 |   2h |  14kg |    72 | Dispatch Cargo #121
+  C019  | Node_004         |    5 |  13h |   7kg |    71 | Dispatch Cargo #19
+  C087  | Node_036         |    5 |  12h |   7kg |    68 | Dispatch Cargo #87
+  C161  | Node_008         |    5 |  13h |  11kg |    67 | Dispatch Cargo #161
+  C179  | Node_002         |    5 |  12h |  13kg |    66 | Dispatch Cargo #179
+  C137  | Node_055         |    5 |  12h |  14kg |    66 | Dispatch Cargo #137
+  C086  | Node_046         |    5 |   7h |  13kg |    64 | Dispatch Cargo #86
+  C082  | Node_059         |    5 |   4h |  14kg |    63 | Dispatch Cargo #82
+  C210  | Node_011         |    5 |   7h |  14kg |    63 | Dispatch Cargo #210
+  C192  | Node_008         |    5 |  17h |   7kg |    62 | Dispatch Cargo #192
+  C158  | Node_010         |    5 |   3h |   4kg |    61 | Dispatch Cargo #158
+  C054  | Node_009         |    5 |  18h |   4kg |    61 | Dispatch Cargo #54
+  C204  | Node_040         |    5 |  20h |  13kg |    60 | Dispatch Cargo #204
+  C132  | Node_038         |    5 |  21h |  11kg |    55 | Dispatch Cargo #132
+  C005  | Node_007         |    5 |  13h |   4kg |    50 | Dispatch Cargo #5
+  C170  | Node_052         |    5 |  20h |  12kg |    47 | Dispatch Cargo #170
+  C147  | Node_005         |    5 |   3h |   5kg |    45 | Dispatch Cargo #147
+  C122  | Node_039         |    5 |  11h |   8kg |    44 | Dispatch Cargo #122
+  C115  | Node_059         |    5 |   3h |   5kg |    41 | Dispatch Cargo #115
+  C142  | Node_042         |    5 |  19h |   3kg |    41 | Dispatch Cargo #142
+  C029  | Node_033         |    5 |   9h |  11kg |    40 | Dispatch Cargo #29
+  C079  | Node_035         |    5 |   1h |   7kg |    38 | Dispatch Cargo #79
+  C148  | Node_028         |    5 |  24h |   4kg |    35 | Dispatch Cargo #148
+  C107  | Node_023         |    5 |   2h |   5kg |    34 | Dispatch Cargo #107
+  C032  | Node_003         |    5 |   2h |  12kg |    34 | Dispatch Cargo #32
+  C095  | Node_035         |    5 |  13h |   8kg |    34 | Dispatch Cargo #95
+  C074  | Node_046         |    5 |  15h |  10kg |    34 | Dispatch Cargo #74
+  C178  | Node_051         |    5 |  12h |   9kg |    33 | Dispatch Cargo #178
+  C118  | Node_035         |    5 |  20h |   6kg |    33 | Dispatch Cargo #118
+  C169  | Node_005         |    5 |  22h |   7kg |    32 | Dispatch Cargo #169
+  C145  | Node_048         |    5 |  23h |   5kg |    32 | Dispatch Cargo #145
+
+  >> Load Result : 155/155 kg (100.00% utilized) | Total Value = 4485
+
+[STAGE 3A: Dijkstra All-Stops Shortest-Path Matrix (km)]
+  [38x38 shortest-path matrix computed via 38 Dijkstra runs]
+
+[STAGE 3B: Ordered Delivery Tour]
+  Stop Sequence : Main_Depot -> Node_001 -> Node_023 -> Node_056 -> Node_043 -> Node_055 -> Node_025 -> Node_011 -> Node_040 -> Node_021 -> Node_036 -> Node_061 -> Node_028 -> Node_045 -> Node_019 -> Node_012 -> Node_034 -> Node_014 -> Node_060 -> Node_030 -> Node_035 -> Node_048 -> Node_009 -> Node_006 -> Node_057 -> Node_049 -> Node_022 -> Node_050 -> Node_052 -> Node_041 -> Node_033 -> Node_032 -> Node_003 -> Node_046 -> Node_010 -> Node_015 -> Node_037 -> Node_024 -> Main_Depot
+  Road Traversal: Main_Depot -> Node_001 -> Node_023 -> Node_051 -> Node_056 -> Node_043 -> Node_055 -> Node_025 -> Node_047 -> Node_011 -> Node_040 -> Node_039 -> Node_021 -> Node_036 -> Node_061 -> Node_005 -> Node_004 -> Node_028 -> Node_045 -> Node_019 -> Node_008 -> Node_012 -> Node_034 -> Node_014 -> Node_007 -> Node_060 -> Node_007 -> Node_030 -> Node_035 -> Node_048 -> Node_059 -> Node_009 -> Node_006 -> Node_057 -> Node_049 -> Node_022 -> Node_050 -> Node_041 -> Node_052 -> Node_041 -> Node_033 -> Node_032 -> Node_003 -> Node_046 -> Node_010 -> Node_015 -> Node_037 -> Node_024 -> Node_001 -> Main_Depot
+
+  Leg-by-Leg Route:
+    [01] Main_Depot       -> Node_001         |   3.02 km | via Main_Depot -> Node_001
+    [02] Node_001         -> Node_023         |  10.43 km | via Node_001 -> Node_023
+    [03] Node_023         -> Node_056         |  11.17 km | via Node_023 -> Node_051 -> Node_056
+    [04] Node_056         -> Node_043         |   8.91 km | via Node_056 -> Node_043
+    [05] Node_043         -> Node_055         |   5.88 km | via Node_043 -> Node_055
+    [06] Node_055         -> Node_025         |   4.23 km | via Node_055 -> Node_025
+    [07] Node_025         -> Node_011         |   7.72 km | via Node_025 -> Node_047 -> Node_011
+    [08] Node_011         -> Node_040         |   2.29 km | via Node_011 -> Node_040
+    [09] Node_040         -> Node_021         |   7.79 km | via Node_040 -> Node_039 -> Node_021
+    [10] Node_021         -> Node_036         |   8.94 km | via Node_021 -> Node_036
+    [11] Node_036         -> Node_061         |  12.54 km | via Node_036 -> Node_061
+    [12] Node_061         -> Node_028         |  10.64 km | via Node_061 -> Node_005 -> Node_004 -> Node_028
+    [13] Node_028         -> Node_045         |  15.19 km | via Node_028 -> Node_045
+    [14] Node_045         -> Node_019         |   9.25 km | via Node_045 -> Node_019
+    [15] Node_019         -> Node_012         |  11.13 km | via Node_019 -> Node_008 -> Node_012
+    [16] Node_012         -> Node_034         |   9.15 km | via Node_012 -> Node_034
+    [17] Node_034         -> Node_014         |   6.35 km | via Node_034 -> Node_014
+    [18] Node_014         -> Node_060         |   7.99 km | via Node_014 -> Node_007 -> Node_060
+    [19] Node_060         -> Node_030         |  10.05 km | via Node_060 -> Node_007 -> Node_030
+    [20] Node_030         -> Node_035         |   4.30 km | via Node_030 -> Node_035
+    [21] Node_035         -> Node_048         |   2.08 km | via Node_035 -> Node_048
+    [22] Node_048         -> Node_009         |   5.65 km | via Node_048 -> Node_059 -> Node_009
+    [23] Node_009         -> Node_006         |   5.79 km | via Node_009 -> Node_006
+    [24] Node_006         -> Node_057         |  10.43 km | via Node_006 -> Node_057
+    [25] Node_057         -> Node_049         |  11.86 km | via Node_057 -> Node_049
+    [26] Node_049         -> Node_022         |   3.78 km | via Node_049 -> Node_022
+    [27] Node_022         -> Node_050         |   7.82 km | via Node_022 -> Node_050
+    [28] Node_050         -> Node_052         |   7.56 km | via Node_050 -> Node_041 -> Node_052
+    [29] Node_052         -> Node_041         |   3.15 km | via Node_052 -> Node_041
+    [30] Node_041         -> Node_033         |   2.59 km | via Node_041 -> Node_033
+    [31] Node_033         -> Node_032         |   4.61 km | via Node_033 -> Node_032
+    [32] Node_032         -> Node_003         |   9.16 km | via Node_032 -> Node_003
+    [33] Node_003         -> Node_046         |   2.46 km | via Node_003 -> Node_046
+    [34] Node_046         -> Node_010         |   4.09 km | via Node_046 -> Node_010
+    [35] Node_010         -> Node_015         |   4.19 km | via Node_010 -> Node_015
+    [36] Node_015         -> Node_037         |   9.69 km | via Node_015 -> Node_037
+    [37] Node_037         -> Node_024         |   8.79 km | via Node_037 -> Node_024
+    [38] Node_024         -> Main_Depot       |  14.24 km | via Node_024 -> Node_001 -> Main_Depot
+
+  >> Total Tour Distance: 284.91 km
+
+[STAGE 4: Runtime Telemetry]
+  * Sorting (merge     ) :   0.1244 ms
+  * 0/1 Knapsack DP      :   0.9294 ms
+  * Dijkstra + TSP       :   1.7165 ms
+  * Total End-to-End     :   2.7778 ms
++------------------------------------------------------------------------------+
