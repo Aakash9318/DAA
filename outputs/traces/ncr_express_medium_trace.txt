@@ -1,0 +1,102 @@
++---------------------------------------------------------------------------------------+
+|  NCR CARGO DISPATCH SYSTEM v2.0  |  Aakash (Roll No: 2501410038)                      |
+|  Scenario : Faridabad-Noida Industrial Corridor (Medium)                              |
+|  Depot    : Main_Depot     | Capacity: 48  kg | Sort: merge  | TSP: nearest_neighbor  |
++---------------------------------------------------------------------------------------+
+
+[STAGE 2A: Ranked Cargo Manifest] (18 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C01   | Noida_Sec37      |    1 |   2h |   7kg |   124 | Firewall Cluster Node
+  C03   | Greater_Noida_W  |    1 |   3h |   6kg |   110 | PCB Assembly Tray
+  C02   | Jasola_Apollo    |    1 |   1h |   4kg |    92 | Blood Plasma Cooler
+  C05   | Ballabgarh       |    2 |   4h |   8kg |   116 | Servo Drive Motor
+  C04   | Tughlakabad      |    2 |   3h |   5kg |    86 | Customs RFID Seals
+  C08   | Kalindi_Kunj     |    2 |   5h |   5kg |    79 | Smart Meter Pack
+  C07   | Surajkund        |    2 |   4h |   4kg |    74 | Hotel Keycard Lot
+  C06   | Badarpur_Border  |    2 |   2h |   3kg |    64 | Toll Transponders
+  C17   | Sector_15        |    2 |   3h |   2kg |    36 | SIM Card Kit
+  C09   | Sector_15        |    3 |   5h |   6kg |    82 | Lab Centrifuges
+  C11   | Bata_Chowk       |    3 |   6h |   4kg |    56 | CNC Carbide Tips
+  C10   | NIT_Faridabad    |    3 |   4h |   3kg |    49 | Diagnostic Strips
+  C12   | Noida_Sec37      |    4 |   8h |   9kg |    94 | Server Rack Rails
+  C14   | Ballabgarh       |    4 |   9h |   7kg |    72 | Hydraulic Valves
+  C13   | Jasola_Apollo    |    4 |   7h |   5kg |    58 | Surgical Masks
+  C16   | Greater_Noida_W  |    5 |  11h |   8kg |    76 | LED Street Drivers
+  C15   | Surajkund        |    5 |  10h |   6kg |    62 | Event Banners
+  C18   | Tughlakabad      |    5 |  12h |   6kg |    54 | Shipping Crates
+
+[STAGE 2B: Optimal Loaded Cargo (0/1 Knapsack DP)] (10 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C01   | Noida_Sec37      |    1 |   2h |   7kg |   124 | Firewall Cluster Node
+  C03   | Greater_Noida_W  |    1 |   3h |   6kg |   110 | PCB Assembly Tray
+  C02   | Jasola_Apollo    |    1 |   1h |   4kg |    92 | Blood Plasma Cooler
+  C05   | Ballabgarh       |    2 |   4h |   8kg |   116 | Servo Drive Motor
+  C04   | Tughlakabad      |    2 |   3h |   5kg |    86 | Customs RFID Seals
+  C08   | Kalindi_Kunj     |    2 |   5h |   5kg |    79 | Smart Meter Pack
+  C07   | Surajkund        |    2 |   4h |   4kg |    74 | Hotel Keycard Lot
+  C06   | Badarpur_Border  |    2 |   2h |   3kg |    64 | Toll Transponders
+  C17   | Sector_15        |    2 |   3h |   2kg |    36 | SIM Card Kit
+  C11   | Bata_Chowk       |    3 |   6h |   4kg |    56 | CNC Carbide Tips
+
+[Deferred Cargo (Next Trip)] (8 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C09   | Sector_15        |    3 |   5h |   6kg |    82 | Lab Centrifuges
+  C10   | NIT_Faridabad    |    3 |   4h |   3kg |    49 | Diagnostic Strips
+  C12   | Noida_Sec37      |    4 |   8h |   9kg |    94 | Server Rack Rails
+  C14   | Ballabgarh       |    4 |   9h |   7kg |    72 | Hydraulic Valves
+  C13   | Jasola_Apollo    |    4 |   7h |   5kg |    58 | Surgical Masks
+  C16   | Greater_Noida_W  |    5 |  11h |   8kg |    76 | LED Street Drivers
+  C15   | Surajkund        |    5 |  10h |   6kg |    62 | Event Banners
+  C18   | Tughlakabad      |    5 |  12h |   6kg |    54 | Shipping Crates
+
+  >> Load Result : 48/48 kg (100.00% utilized) | Total Value = 837
+  >> Greedy V/W  : 10 items, 47/48 kg, Value = 830 (DP gain = +7)
+
+[STAGE 3A: Dijkstra All-Stops Shortest-Path Matrix (km)]
+  From \ To              Main_Depot      Noida_Sec37  Greater_Noida_W    Jasola_Apollo       Ballabgarh      Tughlakabad     Kalindi_Kunj        Surajkund  Badarpur_Border        Sector_15       Bata_Chowk
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Main_Depot                   0.00            19.50            22.90            16.60             5.30            16.40            15.30             9.90            12.20             7.50             3.40
+  Noida_Sec37                 19.50             0.00             5.90             8.50            21.00            13.60             4.20            18.80            12.90            12.00            16.10
+  Greater_Noida_W             22.90             5.90             0.00            11.90            24.40            17.00             7.60            22.20            16.30            15.40            19.50
+  Jasola_Apollo               16.60             8.50            11.90             0.00            18.10             5.10             4.30            10.30             4.40             9.10            13.20
+  Ballabgarh                   5.30            21.00            24.40            18.10             0.00            17.90            16.80            15.20            13.70             9.00             4.90
+  Tughlakabad                 16.40            13.60            17.00             5.10            17.90             0.00             9.40            10.10             4.20             8.90            13.00
+  Kalindi_Kunj                15.30             4.20             7.60             4.30            16.80             9.40             0.00            14.60             8.70             7.80            11.90
+  Surajkund                    9.90            18.80            22.20            10.30            15.20            10.10            14.60             0.00             5.90            10.60            13.30
+  Badarpur_Border             12.20            12.90            16.30             4.40            13.70             4.20             8.70             5.90             0.00             4.70             8.80
+  Sector_15                    7.50            12.00            15.40             9.10             9.00             8.90             7.80            10.60             4.70             0.00             4.10
+  Bata_Chowk                   3.40            16.10            19.50            13.20             4.90            13.00            11.90            13.30             8.80             4.10             0.00
+
+[STAGE 3B: Ordered Delivery Tour]
+  Stop Sequence : Main_Depot -> Bata_Chowk -> Sector_15 -> Badarpur_Border -> Tughlakabad -> Jasola_Apollo -> Kalindi_Kunj -> Noida_Sec37 -> Greater_Noida_W -> Surajkund -> Ballabgarh -> Main_Depot
+  Road Traversal: Main_Depot -> Bata_Chowk -> Sector_15 -> Badarpur_Border -> Tughlakabad -> Jasola_Apollo -> Kalindi_Kunj -> Noida_Sec37 -> Greater_Noida_W -> Kalindi_Kunj -> Jasola_Apollo -> Badarpur_Border -> Surajkund -> NIT_Faridabad -> Main_Depot -> Ballabgarh -> Main_Depot
+
+  Leg-by-Leg Route:
+    [01] Main_Depot       -> Bata_Chowk       |   3.40 km | via Main_Depot -> Bata_Chowk
+    [02] Bata_Chowk       -> Sector_15        |   4.10 km | via Bata_Chowk -> Sector_15
+    [03] Sector_15        -> Badarpur_Border  |   4.70 km | via Sector_15 -> Badarpur_Border
+    [04] Badarpur_Border  -> Tughlakabad      |   4.20 km | via Badarpur_Border -> Tughlakabad
+    [05] Tughlakabad      -> Jasola_Apollo    |   5.10 km | via Tughlakabad -> Jasola_Apollo
+    [06] Jasola_Apollo    -> Kalindi_Kunj     |   4.30 km | via Jasola_Apollo -> Kalindi_Kunj
+    [07] Kalindi_Kunj     -> Noida_Sec37      |   4.20 km | via Kalindi_Kunj -> Noida_Sec37
+    [08] Noida_Sec37      -> Greater_Noida_W  |   5.90 km | via Noida_Sec37 -> Greater_Noida_W
+    [09] Greater_Noida_W  -> Surajkund        |  22.20 km | via Greater_Noida_W -> Kalindi_Kunj -> Jasola_Apollo -> Badarpur_Border -> Surajkund
+    [10] Surajkund        -> Ballabgarh       |  15.20 km | via Surajkund -> NIT_Faridabad -> Main_Depot -> Ballabgarh
+    [11] Ballabgarh       -> Main_Depot       |   5.30 km | via Ballabgarh -> Main_Depot
+
+  >> Total Tour Distance: 78.60 km
+
+[STAGE 4: Route Quality Comparison]
+  Nearest-Neighbor TSP : 78.60 km
+  NN + 2-Opt Refined   : 69.20 km (Main_Depot -> Surajkund -> Badarpur_Border -> Tughlakabad -> Jasola_Apollo -> Kalindi_Kunj -> Noida_Sec37 -> Greater_Noida_W -> Sector_15 -> Bata_Chowk -> Ballabgarh -> Main_Depot)
+  Held-Karp Exact TSP  : 69.20 km (Main_Depot -> Ballabgarh -> Bata_Chowk -> Sector_15 -> Kalindi_Kunj -> Noida_Sec37 -> Greater_Noida_W -> Jasola_Apollo -> Tughlakabad -> Badarpur_Border -> Surajkund -> Main_Depot) [NN/Exact = 1.136x]
+
+[STAGE 4: Runtime Telemetry]
+  * Sorting (merge     ) :   0.0168 ms
+  * 0/1 Knapsack DP      :   0.0366 ms
+  * Dijkstra + TSP       :   0.0866 ms
+  * Total End-to-End     :   0.1523 ms
++------------------------------------------------------------------------------+

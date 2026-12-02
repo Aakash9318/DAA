@@ -1,0 +1,61 @@
+{
+  "name": "Faridabad-Noida Industrial Corridor (Medium)",
+  "depot": "Main_Depot",
+  "capacity": 48,
+  "graph": {
+    "directed": false,
+    "nodes": [
+      {"id": "Main_Depot", "coord": [6.0, 2.0]},
+      {"id": "Ballabgarh", "coord": [11.0, 0.5]},
+      {"id": "Bata_Chowk", "coord": [8.0, 4.5]},
+      {"id": "NIT_Faridabad", "coord": [3.5, 6.0]},
+      {"id": "Sector_15", "coord": [8.5, 8.5]},
+      {"id": "Surajkund", "coord": [4.0, 11.0]},
+      {"id": "Badarpur_Border", "coord": [9.5, 13.0]},
+      {"id": "Tughlakabad", "coord": [7.5, 16.5]},
+      {"id": "Jasola_Apollo", "coord": [12.5, 16.0]},
+      {"id": "Kalindi_Kunj", "coord": [15.0, 12.5]},
+      {"id": "Noida_Sec37", "coord": [18.5, 14.5]},
+      {"id": "Greater_Noida_W", "coord": [22.0, 10.0]}
+    ],
+    "edges": [
+      {"u": "Main_Depot", "v": "Ballabgarh", "weight": 5.3},
+      {"u": "Main_Depot", "v": "Bata_Chowk", "weight": 3.4},
+      {"u": "Main_Depot", "v": "NIT_Faridabad", "weight": 4.8},
+      {"u": "Ballabgarh", "v": "Bata_Chowk", "weight": 4.9},
+      {"u": "Bata_Chowk", "v": "Sector_15", "weight": 4.1},
+      {"u": "NIT_Faridabad", "v": "Sector_15", "weight": 5.6},
+      {"u": "NIT_Faridabad", "v": "Surajkund", "weight": 5.1},
+      {"u": "Surajkund", "v": "Badarpur_Border", "weight": 5.9},
+      {"u": "Sector_15", "v": "Badarpur_Border", "weight": 4.7},
+      {"u": "Sector_15", "v": "Kalindi_Kunj", "weight": 7.8},
+      {"u": "Badarpur_Border", "v": "Tughlakabad", "weight": 4.2},
+      {"u": "Badarpur_Border", "v": "Jasola_Apollo", "weight": 4.4},
+      {"u": "Tughlakabad", "v": "Jasola_Apollo", "weight": 5.1},
+      {"u": "Jasola_Apollo", "v": "Kalindi_Kunj", "weight": 4.3},
+      {"u": "Kalindi_Kunj", "v": "Noida_Sec37", "weight": 4.2},
+      {"u": "Kalindi_Kunj", "v": "Greater_Noida_W", "weight": 7.6},
+      {"u": "Noida_Sec37", "v": "Greater_Noida_W", "weight": 5.9}
+    ]
+  },
+  "parcels": [
+    {"parcel_id": "C01", "destination": "Noida_Sec37", "weight": 7, "value": 124, "deadline": 2, "priority": 1, "description": "Firewall Cluster Node"},
+    {"parcel_id": "C02", "destination": "Jasola_Apollo", "weight": 4, "value": 92, "deadline": 1, "priority": 1, "description": "Blood Plasma Cooler"},
+    {"parcel_id": "C03", "destination": "Greater_Noida_W", "weight": 6, "value": 110, "deadline": 3, "priority": 1, "description": "PCB Assembly Tray"},
+    {"parcel_id": "C04", "destination": "Tughlakabad", "weight": 5, "value": 86, "deadline": 3, "priority": 2, "description": "Customs RFID Seals"},
+    {"parcel_id": "C05", "destination": "Ballabgarh", "weight": 8, "value": 116, "deadline": 4, "priority": 2, "description": "Servo Drive Motor"},
+    {"parcel_id": "C06", "destination": "Badarpur_Border", "weight": 3, "value": 64, "deadline": 2, "priority": 2, "description": "Toll Transponders"},
+    {"parcel_id": "C07", "destination": "Surajkund", "weight": 4, "value": 74, "deadline": 4, "priority": 2, "description": "Hotel Keycard Lot"},
+    {"parcel_id": "C08", "destination": "Kalindi_Kunj", "weight": 5, "value": 79, "deadline": 5, "priority": 2, "description": "Smart Meter Pack"},
+    {"parcel_id": "C09", "destination": "Sector_15", "weight": 6, "value": 82, "deadline": 5, "priority": 3, "description": "Lab Centrifuges"},
+    {"parcel_id": "C10", "destination": "NIT_Faridabad", "weight": 3, "value": 49, "deadline": 4, "priority": 3, "description": "Diagnostic Strips"},
+    {"parcel_id": "C11", "destination": "Bata_Chowk", "weight": 4, "value": 56, "deadline": 6, "priority": 3, "description": "CNC Carbide Tips"},
+    {"parcel_id": "C12", "destination": "Noida_Sec37", "weight": 9, "value": 94, "deadline": 8, "priority": 4, "description": "Server Rack Rails"},
+    {"parcel_id": "C13", "destination": "Jasola_Apollo", "weight": 5, "value": 58, "deadline": 7, "priority": 4, "description": "Surgical Masks"},
+    {"parcel_id": "C14", "destination": "Ballabgarh", "weight": 7, "value": 72, "deadline": 9, "priority": 4, "description": "Hydraulic Valves"},
+    {"parcel_id": "C15", "destination": "Surajkund", "weight": 6, "value": 62, "deadline": 10, "priority": 5, "description": "Event Banners"},
+    {"parcel_id": "C16", "destination": "Greater_Noida_W", "weight": 8, "value": 76, "deadline": 11, "priority": 5, "description": "LED Street Drivers"},
+    {"parcel_id": "C17", "destination": "Sector_15", "weight": 2, "value": 36, "deadline": 3, "priority": 2, "description": "SIM Card Kit"},
+    {"parcel_id": "C18", "destination": "Tughlakabad", "weight": 6, "value": 54, "deadline": 12, "priority": 5, "description": "Shipping Crates"}
+  ]
+}

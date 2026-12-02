@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /Users/aakash/Workspace/DAA/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/aakash/Workspace/DAA/Aakash_2501410038
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 12 items
+
+tests/test_dispatch_core.py::test_all_sorting_algorithms[merge] PASSED   [  8%]
+tests/test_dispatch_core.py::test_all_sorting_algorithms[heap] PASSED    [ 16%]
+tests/test_dispatch_core.py::test_all_sorting_algorithms[quick] PASSED   [ 25%]
+tests/test_dispatch_core.py::test_all_sorting_algorithms[bubble] PASSED  [ 33%]
+tests/test_dispatch_core.py::test_all_sorting_algorithms[timsort] PASSED [ 41%]
+tests/test_dispatch_core.py::test_merge_and_heap_sort_determinism_on_ties PASSED [ 50%]
+tests/test_dispatch_core.py::test_knapsack_variants_and_greedy_gap PASSED [ 58%]
+tests/test_dispatch_core.py::test_dijkstra_and_tsp_properties PASSED     [ 66%]
+tests/test_dispatch_core.py::test_end_to_end_scenarios[scenarios/faridabad_mini.json] PASSED [ 75%]
+tests/test_dispatch_core.py::test_end_to_end_scenarios[scenarios/ncr_express_medium.json] PASSED [ 83%]
+tests/test_dispatch_core.py::test_end_to_end_scenarios[scenarios/regional_stress_large.json] PASSED [ 91%]
+tests/test_dispatch_core.py::test_synthetic_city_pipeline PASSED         [100%]
+
+============================== 12 passed in 0.01s ==============================

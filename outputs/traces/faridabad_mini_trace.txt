@@ -1,0 +1,74 @@
++---------------------------------------------------------------------------------------+
+|  NCR CARGO DISPATCH SYSTEM v2.0  |  Aakash (Roll No: 2501410038)                      |
+|  Scenario : Faridabad Mini Express (Hand-Traceable)                                   |
+|  Depot    : Main_Depot     | Capacity: 24  kg | Sort: merge  | TSP: nearest_neighbor  |
++---------------------------------------------------------------------------------------+
+
+[STAGE 2A: Ranked Cargo Manifest] (8 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C02   | Ballabgarh       |    1 |   3h |  12kg |   132 | Industrial PLC Unit
+  C03   | Sector_15        |    1 |   2h |  12kg |   128 | Cardiac Monitor
+  C01   | Surajkund        |    1 |   2h |   6kg |    78 | Biometric Server Kit
+  C04   | Badarpur_Border  |    2 |   4h |  12kg |   126 | Fiber Splice Box
+  C05   | NIT_Faridabad    |    2 |   3h |   5kg |    48 | Thermal Printers
+  C06   | Bata_Chowk       |    3 |   5h |   4kg |    36 | Barcode Scanners
+  C07   | Surajkund        |    3 |   6h |   3kg |    24 | Hospital Uniforms
+  C08   | Ballabgarh       |    4 |   8h |   9kg |    72 | Packaging Films
+
+[STAGE 2B: 0/1 Knapsack DP Matrix] (rows = items 0..n, cols = capacity 0..W)
+  Cargo       |   0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24
+  -----------------------------------------------------------------------------------------------------------------
+  0 (empty)   |   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+  C02(w=12)   |   0   0   0   0   0   0   0   0   0   0   0   0 132 132 132 132 132 132 132 132 132 132 132 132 132
+  C03(w=12)   |   0   0   0   0   0   0   0   0   0   0   0   0 132 132 132 132 132 132 132 132 132 132 132 132 260
+  C01(w=6)    |   0   0   0   0   0   0  78  78  78  78  78  78 132 132 132 132 132 132 210 210 210 210 210 210 260
+  C04(w=12)   |   0   0   0   0   0   0  78  78  78  78  78  78 132 132 132 132 132 132 210 210 210 210 210 210 260
+  C05(w=5)    |   0   0   0   0   0  48  78  78  78  78  78 126 132 132 132 132 132 180 210 210 210 210 210 258 260
+  C06(w=4)    |   0   0   0   0  36  48  78  78  78  84 114 126 132 132 132 162 168 180 210 210 210 216 246 258 260
+  C07(w=3)    |   0   0   0  24  36  48  78  78  78 102 114 126 132 138 150 162 168 180 210 210 210 234 246 258 260
+  C08(w=9)    |   0   0   0  24  36  48  78  78  78 102 114 126 132 138 150 162 168 180 210 210 210 234 246 258 260
+
+[STAGE 2B: Optimal Loaded Cargo (0/1 Knapsack DP)] (2 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C02   | Ballabgarh       |    1 |   3h |  12kg |   132 | Industrial PLC Unit
+  C03   | Sector_15        |    1 |   2h |  12kg |   128 | Cardiac Monitor
+
+[Deferred Cargo (Next Trip)] (6 items)
+  ID    | Destination      | Prio |  Due |    Wt |   Val | Notes
+  --------------------------------------------------------------
+  C01   | Surajkund        |    1 |   2h |   6kg |    78 | Biometric Server Kit
+  C04   | Badarpur_Border  |    2 |   4h |  12kg |   126 | Fiber Splice Box
+  C05   | NIT_Faridabad    |    2 |   3h |   5kg |    48 | Thermal Printers
+  C06   | Bata_Chowk       |    3 |   5h |   4kg |    36 | Barcode Scanners
+  C07   | Surajkund        |    3 |   6h |   3kg |    24 | Hospital Uniforms
+  C08   | Ballabgarh       |    4 |   8h |   9kg |    72 | Packaging Films
+
+  >> Load Result : 24/24 kg (100.00% utilized) | Total Value = 260
+  >> Greedy V/W  : 3 items, 23/24 kg, Value = 258 (DP gain = +2)
+
+[STAGE 3A: Dijkstra All-Stops Shortest-Path Matrix (km)]
+  From \ To    Main_Depot  Ballabgarh   Sector_15
+  ------------------------------------------------
+  Main_Depot         0.00        9.90        8.80
+  Ballabgarh         9.90        0.00        7.40
+  Sector_15          8.80        7.40        0.00
+
+[STAGE 3B: Ordered Delivery Tour]
+  Stop Sequence : Main_Depot -> Sector_15 -> Ballabgarh -> Main_Depot
+  Road Traversal: Main_Depot -> NIT_Faridabad -> Sector_15 -> Ballabgarh -> Bata_Chowk -> Main_Depot
+
+  Leg-by-Leg Route:
+    [01] Main_Depot       -> Sector_15        |   8.80 km | via Main_Depot -> NIT_Faridabad -> Sector_15
+    [02] Sector_15        -> Ballabgarh       |   7.40 km | via Sector_15 -> Ballabgarh
+    [03] Ballabgarh       -> Main_Depot       |   9.90 km | via Ballabgarh -> Bata_Chowk -> Main_Depot
+
+  >> Total Tour Distance: 26.10 km
+
+[STAGE 4: Runtime Telemetry]
+  * Sorting (merge     ) :   0.0083 ms
+  * 0/1 Knapsack DP      :   0.0119 ms
+  * Dijkstra + TSP       :   0.0284 ms
+  * Total End-to-End     :   0.0610 ms
++------------------------------------------------------------------------------+
